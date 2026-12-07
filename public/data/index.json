@@ -1,0 +1,110 @@
+[
+ {
+  "symbol": "SPY",
+  "name": "S&P 500 ETF",
+  "file": "SPY.json",
+  "bars": 6773,
+  "from": 10959,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "QQQ",
+  "name": "Nasdaq 100 ETF",
+  "file": "QQQ.json",
+  "bars": 6773,
+  "from": 10959,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "AAPL",
+  "name": "Apple",
+  "file": "AAPL.json",
+  "bars": 6773,
+  "from": 10959,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "NVDA",
+  "name": "Nvidia",
+  "file": "NVDA.json",
+  "bars": 6773,
+  "from": 10959,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "TSLA",
+  "name": "Tesla",
+  "file": "TSLA.json",
+  "bars": 4136,
+  "from": 14789,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "GLD",
+  "name": "Gold ETF",
+  "file": "GLD.json",
+  "bars": 5547,
+  "from": 12740,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "TLT",
+  "name": "20Y Treasury ETF",
+  "file": "TLT.json",
+  "bars": 6129,
+  "from": 11898,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "BTC-USD",
+  "name": "Bitcoin",
+  "file": "BTC-USD.json",
+  "bars": 4465,
+  "from": 16330,
+  "to": 20794,
+  "periodsPerYear": 365
+ },
+ {
+  "symbol": "ETH-USD",
+  "name": "Ethereum",
+  "file": "ETH-USD.json",
+  "bars": 3316,
+  "from": 17479,
+  "to": 20794,
+  "periodsPerYear": 365
+ },
+ {
+  "symbol": "^NSEI",
+  "name": "Nifty 50",
+  "file": "NSEI.json",
+  "bars": 4715,
+  "from": 13773,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "RELIANCE.NS",
+  "name": "Reliance Industries",
+  "file": "RELIANCE_NS.json",
+  "bars": 6714,
+  "from": 10959,
+  "to": 20794,
+  "periodsPerYear": 252
+ },
+ {
+  "symbol": "EURUSD=X",
+  "name": "EUR/USD",
+  "file": "EURUSDX.json",
+  "bars": 5972,
+  "from": 12387,
+  "to": 20794,
+  "periodsPerYear": 252
+ }
+]
