@@ -361,7 +361,7 @@ export function runAudit(s: Series, cfgIn: Partial<AuditConfig> = {}, progress: 
   const parts: ScorePart[] = [
     { key: "dsr", label: "Survives deflation", max: 35, points: 35 * dsrProb, detail: `${pct(dsrProb)} chance the best Sharpe is real after ${trials.toLocaleString()} trials` },
     { key: "pbo", label: "Not overfit", max: 15, points: 15 * (1 - pbo.pbo), detail: `${pct(pbo.pbo)} probability of backtest overfitting` },
-    { key: "monkey", label: "Beats random timing", max: 30, points: 30 * clamp01((monkey.percentile - 0.5) / 0.45), detail: `Beats ${pct(monkey.percentile)} of ${cfg.monkeySims} random traders` },
+    { key: "monkey", label: "Beats random timing", max: 30, points: 30 * clamp01((monkey.percentile - 0.5) / 0.45), detail: `Beats ${pct(monkey.percentile)} of ${cfg.monkeySims.toLocaleString("en-US")} random traders` },
     { key: "retention", label: "Edge survives reality", max: 15, points: 15 * retention, detail: `Keeps ${pct(retention)} of the Sharpe your backtester promised` },
     { key: "plateau", label: "Stable parameters", max: 5, points: 5 * plateau, detail: plateau > 0.8 ? "Best setting sits on a broad plateau" : "Best setting is a narrow spike" },
   ];
